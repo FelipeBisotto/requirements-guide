@@ -11,7 +11,7 @@ New to requirements? Start here. Each concept answers the same four questions:
 
 One example runs through the page: a small online store.
 
-Codes such as C5 refer to the characteristics in the INCOSE Guide to Writing Requirements, version 4. The explanations are this project's own wording.
+Codes such as C5 refer to the characteristics in the Guide to Writing Requirements, version 4, published by INCOSE, the International Council on Systems Engineering ([what is INCOSE?](../README.md#what-is-incose)). The explanations are this project's own wording.
 
 ## Why bother?
 

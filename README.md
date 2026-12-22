@@ -16,6 +16,19 @@ So why do other systems not use the same methods? One fair reason is cost. Certi
 
 This guide keeps the writing and leaves out the paperwork.
 
+## What is INCOSE?
+
+INCOSE is the **International Council on Systems Engineering**, a not-for-profit professional organization founded in 1990. Its members work on a shared question: how do we build complex systems that succeed as a whole, and not only part by part? ([About INCOSE](https://www.incose.org/about-incose))
+
+One of its working groups publishes the **Guide to Writing Requirements**. Version 4 has 42 rules for writing requirements and 15 characteristics that good ones share. For example, a requirement should be necessary, unambiguous, singular and verifiable.
+
+| INCOSE is | INCOSE is not |
+|---|---|
+| A professional community that publishes good practices | A government body or a regulator |
+| A reference that a project can choose to follow | A law, or a certificate that your requirements are correct |
+
+This guide uses those rules as its base and explains them in plain language, with examples from everyday software.
+
 ## When to use it
 
 | Situation | Suggestion |
@@ -119,7 +132,7 @@ An agent can write a clean sentence about the wrong thing. Read the result, answ
 
 ## What it is based on
 
-- **INCOSE Guide to Writing Requirements, version 4**, for the quality of requirement statements. This guide cites its rule numbers (R1 to R42) and characteristics (C1 to C15).
+- **INCOSE Guide to Writing Requirements, version 4** ([what is INCOSE?](#what-is-incose)), for the quality of requirement statements. This guide cites its rule numbers (R1 to R42) and characteristics (C1 to C15).
 - **EARS**, the Easy Approach to Requirements Syntax, for sentence patterns.
 - **ISO/IEC 25010:2023**, for the categories of non-functional requirements.
 

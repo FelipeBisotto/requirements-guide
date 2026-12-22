@@ -4,7 +4,7 @@ How to write one requirement well, and then a good set of them.
 
 Fields in [square brackets] are values that you must supply, each with an [origin](values.md).
 
-Rule numbers in parentheses refer to the INCOSE Guide to Writing Requirements, version 4. The explanations are this project's own wording. Read the original for the authoritative text.
+Rule numbers in parentheses refer to the Guide to Writing Requirements, version 4, published by INCOSE, the International Council on Systems Engineering ([what is INCOSE?](../README.md#what-is-incose)). The explanations are this project's own wording. Read the original for the authoritative text.
 
 ## Need, requirement, design
 
