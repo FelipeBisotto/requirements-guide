@@ -1,6 +1,6 @@
 # Requirements Guide
 
-**Aircraft, cars, trains and medical devices depend on carefully written requirements. Why doesn't the software we use every day?**
+**Critical systems, such as aircraft, cars, trains and medical devices, depend on carefully written requirements. Why doesn't the software we use every day?**
 
 A practical guide, with templates, worked examples and an AI agent, for writing requirements with the discipline of critical systems in projects that are not critical.
 
