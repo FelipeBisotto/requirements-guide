@@ -1,14 +1,14 @@
 # Requirements Guide
 
-**If a vague requirement is unacceptable in an aircraft, why do we accept it in the software we use every day?**
+**Aircraft, cars, trains and medical devices depend on carefully written requirements. Why doesn't the software we use every day?**
 
 A practical guide, with templates, worked examples and an AI agent, for writing requirements with the discipline of critical systems in projects that are not critical.
 
 ## Why this project exists
 
-In critical systems, each requirement has an identifier, a reason, a single meaning and a way to prove that it was met. Lives can depend on it.
+In an aircraft, a car's braking system, a railway signal or an insulin pump, a vague requirement can cost lives. That is why critical industries have their own standards, such as DO-178C for airborne software, ISO 26262 for road vehicles and IEC 62304 for medical device software. The goal is that each requirement has an identifier, a reason, a single meaning and a way to prove that it was met.
 
-Everyday software often starts with "the system should be fast and easy to use". Nobody dies, so nobody insists. The team finds out what was missing when the last item is sold twice, a customer is charged twice, or the client says, "That is not what I meant."
+Now think of the software you used today: a store, a bank app, a booking page, a system at work. It often starts with "the system should be fast and easy to use". Nobody dies, so nobody insists. The team finds out what was missing when the last item is sold twice, a customer is charged twice, or the client says, "That is not what I meant."
 
 This is a common problem. In a [survey of 228 companies in 10 countries](https://arxiv.org/pdf/1707.00144), incomplete or hidden requirements were the most cited requirements problem, named by 48 %.
 
